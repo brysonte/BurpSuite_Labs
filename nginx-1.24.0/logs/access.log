@@ -9,3 +9,4 @@
 127.0.0.1 - - [09/Dec/2025:00:54:39 -0500] "GET /Cross-site_Request_Forgery/CSRF-DuplicatedCookies.html HTTP/2.0" 200 626 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
 127.0.0.1 - - [09/Dec/2025:00:57:30 -0500] "GET /Cross-site_Request_Forgery/CSRF-DuplicatedCookies.html HTTP/2.0" 200 626 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
 127.0.0.1 - - [09/Dec/2025:00:57:45 -0500] "GET /Cross-site_Request_Forgery/CSRF-DuplicatedCookies.html HTTP/2.0" 200 626 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+127.0.0.1 - - [09/Dec/2025:00:59:45 -0500] "GET /Cross-site_Request_Forgery/CSRF-DuplicatedCookies.html HTTP/2.0" 200 1086 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
